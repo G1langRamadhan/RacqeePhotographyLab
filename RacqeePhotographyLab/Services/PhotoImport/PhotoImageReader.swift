@@ -25,7 +25,9 @@ enum PhotoImageReader {
         case UTType.heic.identifier: format = .heic
         default: throw PhotoError.unsupported
         }
-        guard CGImageSourceGetCount(source) == 1 else { throw PhotoError.animated }
+        let count = CGImageSourceGetCount(source)
+        guard count > 0 else { throw PhotoError.invalid(filename) }
+        guard count == 1 else { throw PhotoError.animated }
         guard let properties = CGImageSourceCopyPropertiesAtIndex(source, 0, nil) as? [CFString: Any],
               let width = properties[kCGImagePropertyPixelWidth] as? Int, width > 0,
               let height = properties[kCGImagePropertyPixelHeight] as? Int, height > 0
@@ -33,6 +35,7 @@ enum PhotoImageReader {
         let orientation = properties[kCGImagePropertyOrientation] as? Int
         if let orientation, !(1...8).contains(orientation) { throw PhotoError.invalid(filename) }
 
+        try SourceContainerCheck.validate(url, format: format, filename: filename)
         // Force pixel decoding. A readable header alone does not establish a valid import.
         _ = try thumbnail(source, maxPixelSize: 96, filename: filename)
         let attributes = try FileManager.default.attributesOfItem(atPath: url.path)

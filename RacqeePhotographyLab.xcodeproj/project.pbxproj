@@ -6,23 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		B01000000000000000000063 /* Non-app files */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (Documentation,);
-			target = A6EBFB9C30B965B900A24F3A;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXContainerItemProxy section */
-		B01000000000000000000006 = {isa = PBXContainerItemProxy; containerPortal = A6EBFB9530B965B900A24F3A; proxyType = 1; remoteGlobalIDString = A6EBFB9C30B965B900A24F3A; remoteInfo = RacqeePhotographyLab; };
-		B0100000000000000000001A = {isa = PBXContainerItemProxy; containerPortal = A6EBFB9530B965B900A24F3A; proxyType = 1; remoteGlobalIDString = A6EBFB9C30B965B900A24F3A; remoteInfo = RacqeePhotographyLab; };
+		B01000000000000000000006 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A6EBFB9530B965B900A24F3A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6EBFB9C30B965B900A24F3A;
+			remoteInfo = RacqeePhotographyLab;
+		};
+		B0100000000000000000001A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A6EBFB9530B965B900A24F3A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6EBFB9C30B965B900A24F3A;
+			remoteInfo = RacqeePhotographyLab;
+		};
 /* End PBXContainerItemProxy section */
-
-/* Begin PBXTargetDependency section */
-		B01000000000000000000005 = {isa = PBXTargetDependency; target = A6EBFB9C30B965B900A24F3A; targetProxy = B01000000000000000000006; };
-		B01000000000000000000019 = {isa = PBXTargetDependency; target = A6EBFB9C30B965B900A24F3A; targetProxy = B0100000000000000000001A; };
-/* End PBXTargetDependency section */
 
 /* Begin PBXFileReference section */
 		A6EBFB9D30B965B900A24F3A /* RacqeePhotographyLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RacqeePhotographyLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -30,16 +29,41 @@
 		B01000000000000000000018 /* RacqeePhotographyLabUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = RacqeePhotographyLabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B01000000000000000000063 /* Exceptions for "RacqeePhotographyLab" folder in "RacqeePhotographyLab" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Documentation,
+			);
+			target = A6EBFB9C30B965B900A24F3A /* RacqeePhotographyLab */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A6EBFB9F30B965B900A24F3A /* RacqeePhotographyLab */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (B01000000000000000000063,);
-			explicitFolders = (Documentation, "Resources/BenchmarkPhotos",);
+			exceptions = (
+				B01000000000000000000063 /* Exceptions for "RacqeePhotographyLab" folder in "RacqeePhotographyLab" target */,
+			);
+			explicitFolders = (
+				Documentation,
+				Resources/BenchmarkPhotos,
+			);
 			path = RacqeePhotographyLab;
 			sourceTree = "<group>";
 		};
-		B01000000000000000000002 /* RacqeePhotographyLabTests */ = {isa = PBXFileSystemSynchronizedRootGroup; name = RacqeePhotographyLabTests; path = Tests/Unit; sourceTree = "<group>"; };
-		B01000000000000000000016 /* RacqeePhotographyLabUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; name = RacqeePhotographyLabUITests; path = Tests/UI; sourceTree = "<group>"; };
+		B01000000000000000000002 /* RacqeePhotographyLabTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			name = RacqeePhotographyLabTests;
+			path = Tests/Unit;
+			sourceTree = "<group>";
+		};
+		B01000000000000000000016 /* RacqeePhotographyLabUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			name = RacqeePhotographyLabUITests;
+			path = Tests/UI;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -99,29 +123,44 @@
 			productType = "com.apple.product-type.application";
 		};
 		B01000000000000000000001 /* RacqeePhotographyLabTests */ = {
-            isa = PBXNativeTarget;
-            buildConfigurationList = B01000000000000000000007;
-            buildPhases = (B01000000000000000000003,);
-            buildRules = ();
-            dependencies = (B01000000000000000000005,);
-            fileSystemSynchronizedGroups = (B01000000000000000000002,);
-            name = RacqeePhotographyLabTests;
-            productName = RacqeePhotographyLabTests;
-            productReference = B01000000000000000000004;
-            productType = "com.apple.product-type.bundle.unit-test";
-        };
+			isa = PBXNativeTarget;
+			buildConfigurationList = B01000000000000000000007 /* Build configuration list for PBXNativeTarget "RacqeePhotographyLabTests" */;
+			buildPhases = (
+				B01000000000000000000003 /* Sources */,
+				B01000000000000000000064 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B01000000000000000000005 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B01000000000000000000002 /* RacqeePhotographyLabTests */,
+			);
+			name = RacqeePhotographyLabTests;
+			productName = RacqeePhotographyLabTests;
+			productReference = B01000000000000000000004 /* RacqeePhotographyLabTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		B01000000000000000000015 /* RacqeePhotographyLabUITests */ = {
-            isa = PBXNativeTarget;
-            buildConfigurationList = B0100000000000000000001B;
-            buildPhases = (B01000000000000000000017,);
-            buildRules = ();
-            dependencies = (B01000000000000000000019,);
-            fileSystemSynchronizedGroups = (B01000000000000000000016,);
-            name = RacqeePhotographyLabUITests;
-            productName = RacqeePhotographyLabUITests;
-            productReference = B01000000000000000000018;
-            productType = "com.apple.product-type.bundle.ui-testing";
-        };
+			isa = PBXNativeTarget;
+			buildConfigurationList = B0100000000000000000001B /* Build configuration list for PBXNativeTarget "RacqeePhotographyLabUITests" */;
+			buildPhases = (
+				B01000000000000000000017 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B01000000000000000000019 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B01000000000000000000016 /* RacqeePhotographyLabUITests */,
+			);
+			name = RacqeePhotographyLabUITests;
+			productName = RacqeePhotographyLabUITests;
+			productReference = B01000000000000000000018 /* RacqeePhotographyLabUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -166,6 +205,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B01000000000000000000064 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -176,9 +222,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B01000000000000000000003 /* Test sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
-		B01000000000000000000017 /* Test sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B01000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B01000000000000000000017 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B01000000000000000000005 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6EBFB9C30B965B900A24F3A /* RacqeePhotographyLab */;
+			targetProxy = B01000000000000000000006 /* PBXContainerItemProxy */;
+		};
+		B01000000000000000000019 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6EBFB9C30B965B900A24F3A /* RacqeePhotographyLab */;
+			targetProxy = B0100000000000000000001A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		A6EBFBA630B965BB00A24F3A /* Debug */ = {
@@ -324,12 +395,12 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLab;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
 			};
 			name = Debug;
 		};
@@ -355,73 +426,73 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLab;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
 			};
 			name = Release;
 		};
-		B01000000000000000000008 /* RacqeePhotographyLabTests Debug */ = {
-            isa = XCBuildConfiguration;
-            buildSettings = {
-                BUNDLE_LOADER = "$(TEST_HOST)";
-                TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RacqeePhotographyLab.app/RacqeePhotographyLab";
-                GENERATE_INFOPLIST_FILE = YES;
-                CODE_SIGN_STYLE = Automatic;
-                PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLabTests;
-                PRODUCT_NAME = "$(TARGET_NAME)";
-                SWIFT_VERSION = 6.0;
-                TARGETED_DEVICE_FAMILY = 1;
-                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-            };
-            name = Debug;
-        };
-		B01000000000000000000009 /* RacqeePhotographyLabTests Release */ = {
-            isa = XCBuildConfiguration;
-            buildSettings = {
-                BUNDLE_LOADER = "$(TEST_HOST)";
-                TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RacqeePhotographyLab.app/RacqeePhotographyLab";
-                GENERATE_INFOPLIST_FILE = YES;
-                CODE_SIGN_STYLE = Automatic;
-                PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLabTests;
-                PRODUCT_NAME = "$(TARGET_NAME)";
-                SWIFT_VERSION = 6.0;
-                TARGETED_DEVICE_FAMILY = 1;
-                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-            };
-            name = Release;
-        };
-		B0100000000000000000001C /* RacqeePhotographyLabUITests Debug */ = {
-            isa = XCBuildConfiguration;
-            buildSettings = {
-                TEST_TARGET_NAME = RacqeePhotographyLab;
-                GENERATE_INFOPLIST_FILE = YES;
-                CODE_SIGN_STYLE = Automatic;
-                PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLabUITests;
-                PRODUCT_NAME = "$(TARGET_NAME)";
-                SWIFT_VERSION = 6.0;
-                TARGETED_DEVICE_FAMILY = 1;
-                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-            };
-            name = Debug;
-        };
-		B0100000000000000000001D /* RacqeePhotographyLabUITests Release */ = {
-            isa = XCBuildConfiguration;
-            buildSettings = {
-                TEST_TARGET_NAME = RacqeePhotographyLab;
-                GENERATE_INFOPLIST_FILE = YES;
-                CODE_SIGN_STYLE = Automatic;
-                PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLabUITests;
-                PRODUCT_NAME = "$(TARGET_NAME)";
-                SWIFT_VERSION = 6.0;
-                TARGETED_DEVICE_FAMILY = 1;
-                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-            };
-            name = Release;
-        };
+		B01000000000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLabTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RacqeePhotographyLab.app/RacqeePhotographyLab";
+			};
+			name = Debug;
+		};
+		B01000000000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLabTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RacqeePhotographyLab.app/RacqeePhotographyLab";
+			};
+			name = Release;
+		};
+		B0100000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLabUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = RacqeePhotographyLab;
+			};
+			name = Debug;
+		};
+		B0100000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RacqeePhotographyLabUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = RacqeePhotographyLab;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -443,8 +514,24 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		B01000000000000000000007 /* RacqeePhotographyLabTests */ = {isa = XCConfigurationList; buildConfigurations = (B01000000000000000000008, B01000000000000000000009,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-		B0100000000000000000001B /* RacqeePhotographyLabUITests */ = {isa = XCConfigurationList; buildConfigurations = (B0100000000000000000001C, B0100000000000000000001D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		B01000000000000000000007 /* Build configuration list for PBXNativeTarget "RacqeePhotographyLabTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B01000000000000000000008 /* Debug */,
+				B01000000000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B0100000000000000000001B /* Build configuration list for PBXNativeTarget "RacqeePhotographyLabUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0100000000000000000001C /* Debug */,
+				B0100000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 	};
 	rootObject = A6EBFB9530B965B900A24F3A /* Project object */;
