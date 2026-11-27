@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "RAC-BEN-001",
+      "filename": "Jessey 01.jpg",
+      "sha256": "5c81e3158c4db7777f5beb960013da46be84ee911b8cd0080973713f168d306c"
+    },
+    {
+      "id": "RAC-BEN-002",
+      "filename": "Jessey 02.jpg",
+      "sha256": "400698a650cb0ea7209d7b56a7bef58aab684b249bd718b2807292e96c015e6c"
+    },
+    {
+      "id": "RAC-BEN-003",
+      "filename": "Jessey 03.jpg",
+      "sha256": "4f49b1704d7c6ff12416aae2bbf1423d71fe9f21881561c5408b9abdc92cc5d5"
+    },
+    {
+      "id": "RAC-BEN-004",
+      "filename": "Joy 01.jpg",
+      "sha256": "53b86d8710078d826e32df35bca7c6acfc0d655a86b14c2e0821e4e3acd9582c"
+    },
+    {
+      "id": "RAC-BEN-005",
+      "filename": "Joy 02.jpg",
+      "sha256": "2e4e67757b278360558760c7c9ad56c3f0021555a49e831e6555d461849e1aef"
+    },
+    {
+      "id": "RAC-BEN-006",
+      "filename": "Joy 03.jpg",
+      "sha256": "f72e478fab35ac7d61b64b14167f19bbf46171a22b47101d66d130c86df64db4"
+    }
+  ]
+}
