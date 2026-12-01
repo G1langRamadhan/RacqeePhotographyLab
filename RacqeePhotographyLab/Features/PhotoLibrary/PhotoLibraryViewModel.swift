@@ -48,6 +48,18 @@ final class PhotoLibraryViewModel {
         }
     }
 
+    private var activeEdits: [String: EditConfiguration] = [:]
+
+    var studioPhotos: [PhotoAsset] { benchmarks + imported }
+
+    func studioEdit(for asset: PhotoAsset) -> EditConfiguration {
+        activeEdits[asset.id] ?? EditConfiguration(sourceAssetID: asset.id)
+    }
+
+    func rememberStudioEdit(_ edit: EditConfiguration) {
+        activeEdits[edit.sourceAssetID] = edit
+    }
+
     func sourceURL(for asset: PhotoAsset) -> URL {
         let root = asset.sourceType == .benchmark ? Bundle.main.bundleURL : storage.root
         return root.appendingPathComponent(asset.relativeFilePath)

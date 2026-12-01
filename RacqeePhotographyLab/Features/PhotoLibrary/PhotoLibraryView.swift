@@ -5,40 +5,25 @@ struct PhotoLibraryView: View {
     @State private var model = PhotoLibraryViewModel()
     @State private var path: [PhotoAsset] = []
     @State private var selection: PhotosPickerItem?
+    @State private var showingStudio = false
 
     var body: some View {
         NavigationStack(path: $path) {
-            List {
-                if model.isLoading { ProgressView("Loading photos…") }
-                Section("Benchmark Photos") {
-                    rows(model.benchmarks)
-                }
-                Section("Imported Photos") {
-                    if model.isImporting { ProgressView("Importing photo…") }
-                    if model.imported.isEmpty && !model.isLoading && !model.isImporting {
-                        Text("No imported photos").foregroundStyle(.secondary)
-                    }
-                    rows(model.imported)
-                }
-                if !model.issues.isEmpty {
-                    Section("Library issues") {
-                        ForEach(model.issues.indices, id: \.self) { index in Text(model.issues[index]) }
-                        Button("Reload library") { Task { await model.load(force: true) } }
-                            .disabled(model.isImporting || model.isLoading)
-                    }
-                }
-            }
+            libraryList
             .navigationTitle("Photo Library")
             .toolbar {
-                PhotosPicker(selection: $selection, matching: .images, preferredItemEncoding: .current) {
-                    Label("Import photo", systemImage: "plus")
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("Create") { showingStudio = true }
+                        .disabled(model.studioPhotos.isEmpty)
                 }
-                .accessibilityLabel("Import photo")
-                .disabled(model.isLoading || model.isImporting)
+                ToolbarItem(placement: .topBarTrailing) {
+                    importButton
+                }
             }
             .navigationDestination(for: PhotoAsset.self) { asset in
-                PhotoDetailView(asset: asset, source: model.sourceURL(for: asset), cache: model.cache)
+                PhotoDetailView(asset: asset, source: model.sourceURL(for: asset), cache: model.cache, library: model)
             }
+            .sheet(isPresented: $showingStudio) { CreativeStudioView(library: model) }
             .task { await model.load() }
             .onChange(of: selection) { _, item in
                 guard let item else { return }
@@ -53,6 +38,37 @@ struct PhotoLibraryView: View {
                 Button("OK", role: .cancel) { model.importError = nil }
             } message: {
                 Text(model.importError ?? "")
+            }
+        }
+    }
+
+    private var importButton: some View {
+        PhotosPicker(selection: $selection, matching: .images, preferredItemEncoding: .current) {
+            Label("Import photo", systemImage: "plus")
+        }
+        .accessibilityLabel("Import photo")
+        .disabled(model.isLoading || model.isImporting)
+    }
+
+    private var libraryList: some View {
+        List {
+            if model.isLoading { ProgressView("Loading photos…") }
+            Section("Benchmark Photos") {
+                rows(model.benchmarks)
+            }
+            Section("Imported Photos") {
+                if model.isImporting { ProgressView("Importing photo…") }
+                if model.imported.isEmpty && !model.isLoading && !model.isImporting {
+                    Text("No imported photos").foregroundStyle(.secondary)
+                }
+                rows(model.imported)
+            }
+            if !model.issues.isEmpty {
+                Section("Library issues") {
+                    ForEach(model.issues.indices, id: \.self) { index in Text(model.issues[index]) }
+                    Button("Reload library") { Task { await model.load(force: true) } }
+                        .disabled(model.isImporting || model.isLoading)
+                }
             }
         }
     }

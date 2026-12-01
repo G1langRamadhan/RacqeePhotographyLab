@@ -51,7 +51,7 @@ enum PhotoImageReader {
         return try thumbnail(source, maxPixelSize: maxPixelSize, filename: url.lastPathComponent)
     }
 
-    private static func open(_ url: URL, filename: String) throws -> CGImageSource {
+    static func open(_ url: URL, filename: String) throws -> CGImageSource {
         guard FileManager.default.isReadableFile(atPath: url.path) else { throw PhotoError.missing(filename) }
         let options = [kCGImageSourceShouldCache: false] as CFDictionary
         guard let source = CGImageSourceCreateWithURL(url as CFURL, options) else { throw PhotoError.invalid(filename) }

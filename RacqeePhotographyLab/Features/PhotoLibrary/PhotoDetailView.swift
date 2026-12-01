@@ -4,6 +4,7 @@ struct PhotoDetailView: View {
     let asset: PhotoAsset
     let source: URL
     let cache: PhotoImageCache
+    let library: PhotoLibraryViewModel
 
     var body: some View {
         List {
@@ -38,6 +39,11 @@ struct PhotoDetailView: View {
         }
         .navigationTitle(asset.filename)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            NavigationLink("Open Lab") {
+                LabWorkspaceView(asset: asset, source: source, library: library)
+            }
+        }
     }
 }
 
